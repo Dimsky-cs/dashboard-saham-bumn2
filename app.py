@@ -521,7 +521,7 @@ with tab2:
     st.markdown("---")
 
 with tab3:
-    st.subheader("Distribusi Harga & Volume")
+    st.subheader("Histogram Per Distribusi")
     
     # Filter kolom yang tersedia di dataframe
     cols = [c for c in ['Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume'] if c in df_filtered_raw.columns]
